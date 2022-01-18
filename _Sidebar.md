@@ -14,7 +14,7 @@
 - [Lab 1 Part 2 - Hydrostatics](https://github.com/AndreasG11/MAE224/wiki/Lab-1:-Hydrostatics)    
 - [Lab 2 - Pipe flow](https://github.com/AndreasG11/MAE224/wiki/Lab-2:-Pipe-Flow)  
 - [Lab 3 - Boundary Layers](https://github.com/AndreasG11/MAE224/wiki/Lab-3:-Boundary-Layers)    
-- [Lab 4 - Lift & Drag](https://github.com/d008/MAE224/wiki/Lab-4:-Lift-and-Drag)  
+- [Lab 4 - Lift & Drag](https://github.com/AndreasG11/MAE224/wiki/Lab-4:-Lift-and-Drag)  
 <!--    o [Introduction to Airfoils and Qblade](https://github.com/AndreasG11/MAE224/wiki/Introduction-to-Airfoils-and-Qblade) -->
 
 ## Wind Turbine Project
