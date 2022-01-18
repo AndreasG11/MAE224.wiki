@@ -6,7 +6,7 @@ The Matlab code has been designed to utilize the latest version of Matlab (curre
 ### Python
 Although the TAs will not be providing you with support for any Python programming, if you prefer to use this method we do have some introductory tutorials and materials as listed below.
 
-[Python to Particle Tutorial](https://github.com/d008/MAE224/wiki/Lab-0:-Python-to-Particle-Communication)
+[Python to Particle Tutorial](https://github.com/AndreasG11/MAE224/wiki/Lab-0:-Python-to-Particle-Communication)
 
 If you want to run the Python code make sure that you have the most up-to-date version of Python 2.7.x.
 Furthermore, if you wish to be able to flash local code to the Particle Photon, you will need to install the requests module.
