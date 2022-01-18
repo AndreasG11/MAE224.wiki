@@ -36,16 +36,16 @@ Quick tutorial on how use a servo with the Photon class and read a PWM signal
 ***
 # Labs
 
-## [Lab 1, Part 1 - Lab Equipment Basics](https://github.com/d008/MAE224/wiki/Lab-1,-Part-1:-Lab-Equipment-Basics)
+## [Lab 1, Part 1 - Lab Equipment Basics](https://github.com/AndreasG11/MAE224/wiki/Lab-1,-Part-1:-Lab-Equipment-Basics)
 Get familiar with all the tools you will be using this semester.
 
-## [Lab 1, Part 2 - Hydrostatics](https://github.com/mkfu/MAE224/wiki/Lab-1:--Hydrostatics)
+## [Lab 1, Part 2 - Hydrostatics](https://github.com/AndreasG11/MAE224/wiki/Lab-1:--Hydrostatics)
 Special topics in hydrostatics.
 
-## [Lab 2 - Pipe Flow](https://github.com/mkfu/MAE224/wiki/Lab-2:-Pipe-Flow)
+## [Lab 2 - Pipe Flow](https://github.com/AndreasG11/MAE224/wiki/Lab-2:-Pipe-Flow)
 Are you in the Moody for some friction factors?
 
-## [Lab 3 - Boundary Layers](https://github.com/mkfu/MAE224/wiki/Lab-3:-Boundary-Layers)
+## [Lab 3 - Boundary Layers](https://github.com/AndreasG11/MAE224/wiki/Lab-3:-Boundary-Layers)
 The wall is the law in this town.
 
 ## [Lab 4 - Lift and Drag](https://github.com/AndreasG11/MAE224/wiki/Lab-4:-Lift-and-Drag)
@@ -55,11 +55,11 @@ What goes up will stay up, if it has enough lift.
 ***
 # Wind Turbine Project
 
-## [Design Requirements and Final Project Guidelines](https://github.com/d008/MAE224/wiki/Wind-Turbine-Design-and-Final-Report-Guidelines)
+## [Design Requirements and Final Project Guidelines](https://github.com/AndreasG11/MAE224/wiki/Wind-Turbine-Design-and-Final-Report-Guidelines)
 How big is too big? Also, what should be in your report?
 
-## [Simulating Wind Turbine Rotors with QBlade](https://github.com/mkfu/MAE224/wiki/Simulating-Wind-Turbine-Rotors-using-Qblade)
+## [Simulating Wind Turbine Rotors with QBlade](https://github.com/AndreasG11/MAE224/wiki/Simulating-Wind-Turbine-Rotors-using-Qblade)
 Can it be done?
 
-## [Exporting Blades to Creo](https://github.com/mkfu/MAE224/wiki/Wind-Turbine-Creo-Export-Tutorial)
+## [Exporting Blades to Creo](https://github.com/AndreasG11/MAE224/wiki/Wind-Turbine-Creo-Export-Tutorial)
 Surely you can't export it to Creo.
