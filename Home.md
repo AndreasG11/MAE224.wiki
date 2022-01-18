@@ -39,7 +39,7 @@ Quick tutorial on how use a servo with the Photon class and read a PWM signal
 ## [Lab 1, Part 1 - Lab Equipment Basics](https://github.com/AndreasG11/MAE224/wiki/Lab-1,-Part-1:-Lab-Equipment-Basics)
 Get familiar with all the tools you will be using this semester.
 
-## [Lab 1, Part 2 - Hydrostatics](https://github.com/AndreasG11/MAE224/wiki/Lab-1:--Hydrostatics)
+## [Lab 1, Part 2 - Hydrostatics](https://github.com/AndreasG11/MAE224/wiki/Lab-1:-Hydrostatics)
 Special topics in hydrostatics.
 
 ## [Lab 2 - Pipe Flow](https://github.com/AndreasG11/MAE224/wiki/Lab-2:-Pipe-Flow)
