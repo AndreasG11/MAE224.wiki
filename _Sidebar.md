@@ -1,13 +1,13 @@
 # [MAE 224 Home](https://d008.github.io/MAE224/)  
 ## [Documentation](https://github.com/mkfu/MAE224/wiki/Class-Description-:-Functions-and-Variables)  
 ## Tutorials  
-- [Setting Up a Photon](https://github.com/d008/MAE224/wiki/Setting-Up-a-Particle-Photon)   
-- [Photon Pinout Diagram](https://github.com/d008/MAE224/wiki/Particle-Photon-Pinout-Diagram)
-- [Example 1 - Read and Write](https://github.com/mkfu/MAE224/wiki/Example-1-:-Read-and-Write-Pins)  
-- [Example 2 - PWMs](https://github.com/d008/MAE224/wiki/Example-2-:-PWMs) 
-- [Example 3 - Servos](https://github.com/mkfu/MAE224/wiki/Example-3-:-Servos)  
+- [Setting Up a Photon](https://github.com/AndreasG11/MAE224/wiki/Setting-Up-a-Particle-Photon)   
+- [Photon Pinout Diagram](https://github.com/AndreasG11/MAE224/wiki/Particle-Photon-Pinout-Diagram)
+- [Example 1 - Read and Write](https://github.com/AndreasG11/MAE224/wiki/Example-1-:-Read-and-Write-Pins)  
+- [Example 2 - PWMs](https://github.com/AndreasG11/MAE224/wiki/Example-2-:-PWMs) 
+- [Example 3 - Servos](https://github.com/d008/MAE224/wiki/Example-3-:-Servos)  
 
-### [Technical Report Guidelines](https://github.com/mkfu/MAE224/wiki/Technical-Report-Guidelines)    
+### [Technical Report Guidelines](https://github.com/d008/MAE224/wiki/Technical-Report-Guidelines)    
 
 ## Labs  
 - [Lab 1 Part 1 - Lab Equipment Basics](https://github.com/d008/MAE224/wiki/Lab-1,-Part-1:-Lab-Equipment-Basics)
