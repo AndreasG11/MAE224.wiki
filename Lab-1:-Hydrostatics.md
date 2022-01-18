@@ -129,7 +129,7 @@ As you should have noticed by now, there appears to be a relationship between he
 
 **Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This report must be a maximum of 2 pages.**
 
-Review the [Technical Report Guidelines](https://github.com/d008/MAE224/wiki/Technical-Report-Guidelines) for detailed instructions on how to format the report. Your report is expected to include (remember, maximum 5 pages):
+Review the [Technical Report Guidelines](https://github.com/AndreasG11/MAE224/wiki/Technical-Report-Guidelines) for detailed instructions on how to format the report. Your report is expected to include (remember, maximum 5 pages):
 
 ### Abstract (10%) 
 
