@@ -5,7 +5,7 @@
 - [Photon Pinout Diagram](https://github.com/AndreasG11/MAE224/wiki/Particle-Photon-Pinout-Diagram)
 - [Example 1 - Read and Write](https://github.com/AndreasG11/MAE224/wiki/Example-1-:-Read-and-Write-Pins)  
 - [Example 2 - PWMs](https://github.com/AndreasG11/MAE224/wiki/Example-2-:-PWMs) 
-- [Example 3 - Servos](https://github.com/d008/MAE224/wiki/Example-3-:-Servos)  
+- [Example 3 - Servos](https://github.com/AndreasG11/MAE224/wiki/Example-3-:-Servos)  
 
 ### [Technical Report Guidelines](https://github.com/AndreasG11/MAE224/wiki/Technical-Report-Guidelines)    
 
