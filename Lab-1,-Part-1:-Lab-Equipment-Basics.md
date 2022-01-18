@@ -1,6 +1,6 @@
 Lab 1 is broken down into two parts:
 - The first part (one you are currently reading) will introduce you to the lab equipment used throughout this semester and teach you some of the basic measurement methods and debugging concepts used for any experiment.
-- In the second part of the lab you will be performing an experiment on fluid hydrostatics (covered [here](https://github.com/d008/MAE224/wiki/Lab-1:--Hydrostatics))
+- In the second part of the lab you will be performing an experiment on fluid hydrostatics (covered [here](https://github.com/AndreasG11/MAE224/wiki/Lab-1:--Hydrostatics))
 
 ## Introduction
 
@@ -10,7 +10,7 @@ At certain points in **all of the labs** your group will be required to demonstr
 
 ## Laboratory Tools and Equipment
 
-The first step of this lab is to set up your Particle Photon. Follow the tutorial [here](https://github.com/d008/MAE224/wiki/Setting-Up-a-Particle-Photon). **_Make sure to verify with the TA that your LED is blinking!_**
+The first step of this lab is to set up your Particle Photon. Follow the tutorial [here](https://github.com/AndreasG11/MAE224/wiki/Setting-Up-a-Particle-Photon). **_Make sure to verify with the TA that your LED is blinking!_**
 
 Now, with your Particle Photon unplugged and powered off, insert it into the breadboard as shown below.
 
@@ -24,7 +24,7 @@ The breadboard or prototyping board will allow you to easily try out new circuit
 
 2. The lettered rows in the middle of the board are connected horizontally in two groups. Pins a-e are connected and pins f-j are connected. Directly in the middle is a small valley to remind you that pins a-e and f-j are not connected to each other. This allows you to branch off from each side of the Photon independently (useful if you don't always want pin A1 going to D1 for example).
 
-You are now prepared to do the first example on how to read/write with your Photon: [Example 1: Read and Write Pins](https://github.com/d008/MAE224/wiki/Example-1-:-Read-and-Write-Pins). **_Once you have completed the tutorial, show your Matlab plot to the TA before continuing_.**
+You are now prepared to do the first example on how to read/write with your Photon: [Example 1: Read and Write Pins](https://github.com/AndreasG11/MAE224/wiki/Example-1-:-Read-and-Write-Pins). **_Once you have completed the tutorial, show your Matlab plot to the TA before continuing_.**
 
 Now on to some of the other electronic equipment in the lab, first the Digital Multi-Meter:
 
