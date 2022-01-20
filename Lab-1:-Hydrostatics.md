@@ -127,6 +127,6 @@ As you should have noticed by now, there appears to be a relationship between he
  
 # Worksheet
 
-Complete this [worksheet](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab2/Lab%202%20Worksheet.docx)  as you work through the lab.  Once completed, submit it through Gradescope before the start of your next lab.  Each group should submit a worksheet.  
+Complete this [worksheet](https://github.com/AndreasG11/MAE224/blob/master/MAE224_Lab1Worksheet.docx)  as you work through the lab.  Once completed, submit it through Gradescope before the start of your next lab.  Each group should submit a worksheet.  
 
 
