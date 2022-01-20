@@ -125,43 +125,8 @@ As you should have noticed by now, there appears to be a relationship between he
 
 3.	What is the shape of the calibration curve (can you show that this truly is the shape)?  
  
-# Guidelines for the report
+# Worksheet
 
-**Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This report must be a maximum of 2 pages.**
-
-Review the [Technical Report Guidelines](https://github.com/AndreasG11/MAE224/wiki/Technical-Report-Guidelines) for detailed instructions on how to format the report. Your report is expected to include (remember, maximum 5 pages):
-
-### Abstract (10%) 
-
-- A short paragraph summarizing your work, including the task and the results. 
-    
-### Introduction (15%)
-
-- Discuss the scientific concept of the lab.  
-- Effectively present the objectives and purpose of the lab and any equation or concept you need. 
-  
-### Experimental Procedure (10%)  
-
-- Provide some details about the experiment and methodology and why you chose your particular setup. 
-- This is a great time to show a figure describing your setup. 
- 
-### Results (15%)
-
-- Keep in mind the main goal of this lab, you are looking to create a calibration curve for your sensor.
-- Provide plots and pictures to illustrate your results. You are free to use whatever plotting program you wish, but your TA's recommend using Matlab. 
-- Make sure to label all axes.
-- Use appropriate font sizes for the labels (it should match your report font size).
-- Include legends if necessary.
-- Make sure the data points are large enough to see clearly.
-- Detailed findings.
- 
-### Discussion (35%)
-
--  Outline sources of error and answer any of the questions brought up in the lab manual.
- 
-### Conclusions (15%)  
-
-- Summarize findings. 
-
+Complete this worksheet as you work through the lab.  Once completed, submit it through Gradescope before the start of your next lab.  Each group should submit a worksheet.  
 
 
