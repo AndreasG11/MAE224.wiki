@@ -11,7 +11,7 @@
 
 ## Labs  
 - [Lab Equipment Basics](https://github.com/AndreasG11/MAE224/wiki/Lab-Equipment-Basics)
-- [Lab 1 Part 2 - Hydrostatics](https://github.com/AndreasG11/MAE224/wiki/Lab-1:-Hydrostatics)    
+- [Lab 1 - Hydrostatics](https://github.com/AndreasG11/MAE224/wiki/Lab-1:-Hydrostatics)    
 - [Lab 2 - Pipe flow](https://github.com/AndreasG11/MAE224/wiki/Lab-2:-Pipe-Flow)  
 - [Lab 3 - Boundary Layers](https://github.com/AndreasG11/MAE224/wiki/Lab-3:-Boundary-Layers)    
 - [Lab 4 - Lift & Drag](https://github.com/AndreasG11/MAE224/wiki/Lab-4:-Lift-and-Drag)  
