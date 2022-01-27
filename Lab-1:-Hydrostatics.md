@@ -70,48 +70,25 @@ To connect the pressure sensor to the Particle Photon:
 4. **Important** Your goal in this lab is to create your own calibration for the pressure sensor. You can compare your calibration to the one in the data sheet, but you must use the derivation found earlier to get the relationship between height and pressure.
 
 ## Test your setup with the fluid
+
+# We will be using the Photon to record measurements. At this point, you want to download Photon.m and IP_Photon.m and the Manometer.m and put them in the same working directory. Edit Manometer.m to reflect your Photon name, Access Token, and the analog pin connected to the sensor output. 
+
 By pressurizing the system, you are changing the manometer height, and you should be able to relate some measured height of the fluid column to the pressure it is applying to the transducer. By taking the appropriate data, you will be able to construct a calibration curve relating the pressure applied to the sensor to the voltage output.
 
-1.	The calibration curve should give you a pressure if you give it a voltage (p(V)).    
+1.    The calibration curve should give you a pressure if you give it a voltage (p(V)).    
 
-2.    Decide how you want to measure the height; you can either use a ruler or the graduated cylinder markings.
+2.    Measure the height of water in each cylinder using the ruler.
 
-3.    Look at how pressure changes in time (live) as you pressurize it. Explain this behavior (can you figure out a way to reduce unwanted behavior?).
+3.    Using Matlab, and the `analogRead()` command, capture **at least** 20 data points at each height and record the corresponding heights.
 
-4.    Using Matlab, and the `analogRead()` command, capture **at least** 20 data points at each height and record the corresponding heights.
+4.    Repeat for 10 different heights.
 
-5.    Repeat for 10 different heights.
+5.    Plot pressure versus the difference in heights between the water columns. Use MATLAB if you can. Show your TA this plot.
 
-6.    Plot pressure versus the difference in heights between the water columns. Use MATLAB if you can. Show your TA this plot.
+6.    What kind of curve-fit makes the most sense?  
 
-7.    What kind of curve-fit makes the most sense?  
+7.    Save your data
 
-8.    Save your data to a text file using the Matlab command snippet below:
-
-Add this code snippet to the end of your .m file to save data as a delimited text file.
-Note: the use of the following code is not mandatory. Collect data in the way that suits you best.
-```matlab
-%Enter your folder name%
-folder = 'C:\Users\your_username_here\Documents\';
-%Enter a unique and descriptive filename%
-fname = 'lab1_p2_hydrostatics.txt'; 
-%Manually enter your recorded height for each pressure measurement%
-height = 0.2;
-
-if exist(strcat(folder,fname),'file')==2
-else
-hdr = {'Heights (m)','Pressure Transducer (V)'}; %Labels for the columns (check units)
-fmt = '%s\t %s\r\n'; %Create a formatting string for the file header 
-fid = fopen([folder fname],'w'); %Open the file to write the header
-fprintf(fid,fmt,hdr{:}); %Write the header
-fclose(fid);
-end
-%Append the actual data to your new file%
-dlmwrite([folder fname],[height volts],'-append','delimiter','\t'); 
-```
-There is a lot going on here, but the functionality is relatively simple. We first create a cell array of strings for the header (so later we will know what data we saved). The next few lines write the header to the file, and the final call to `dlmwrite()` writes the actual data to a new line at the end of the file. Note that you will need to manually enter your height data into the `height` variable each time you collect a data set, and don't forget to change the folder location and filename as well!
-
-_Remember_: You can get information on any function in Matlab by typing `help function_name` and hitting enter in the command window.
  
 ## Ain’t No Mountain High Enough...:
 As you should have noticed by now, there appears to be a relationship between heights and pressures (ever considered why pressure sometimes is measured in millimeters of mercury or inches of water? ). Elevate one of the graduated cylinders, say on top of one of the tool boxes.  Is there a clever way to determine the height that you elevated the cylinder (aside from measuring it directly with a ruler)? What happens if you lift the flexible tubing connecting the graduated cylinders above the free surface of the water? Does the manometer still work? Why or why not?  
