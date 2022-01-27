@@ -73,23 +73,24 @@ To connect the pressure sensor to the Particle Photon:
 
 ### _We will be using the Photon/MATLAB to record pressure. To start, download Photon.m, IP_Photon.m, and Manometer.m and put them in the same working directory. Edit Manometer.m to reflect: (1) your Photon name, (2) Access Token, and (3) the analog pin connected to the sensor output._
 
-By pressurizing the system, you are changing the manometer height, and you should be able to relate some measured height of the fluid column to the pressure it is applying to the transducer. By taking the appropriate data, you will be able to construct a calibration curve relating the pressure applied to the sensor to the voltage output.
+By pressurizing the system, you are changing the manometer height, and you should be able to relate some measured height of the fluid column to the pressure it is applying to the transducer. By taking the appropriate data, you will be able to construct a calibration curve relating the pressure applied to the sensor to the voltage output. The calibration curve should give you a pressure if you give it a voltage (p(V)).  
 
-1.    The calibration curve should give you a pressure if you give it a voltage (p(V)).    
-
-2.    Fill the cylinder with water. Observe the heights in the graduated cylinders before pressuring the cylinder. Measure the height of water in each 
+1.    Fill the cylinder with water. Observe the heights in the graduated cylinders before pressuring the cylinder. Measure the height of water in each 
       cylinder using the ruler. Record your measurements somewhere (spreadsheet, lab notebook, etc)
 
-3.    Using MATLAB, and the `analogRead()` command, capture **at least** 20 data points at each height and record the corresponding heights.
+2.    Using MATLAB, and the `analogRead()` command, capture **at least** 20 data points at each height and record the 
+      corresponding heights.
 
-4.    Pressure the cylinder using the hand pump (be sure the tube clamp is open when pumping and be sure to lock it when you're finished pressurizing the 
+3.    Pressure the cylinder using the hand pump (be sure the tube clamp is open when pumping and be sure to lock it when you're finished pressurizing the 
       cylinder. Repeat for 10 different heights.
 
-5.    Plot pressure versus the difference in heights between the water columns. Use MATLAB if you can. Show your TA this plot.
+4.    Plot pressure versus the difference in heights between the water columns. Use MATLAB if you can. Show your TA this plot.
 
-6.    What kind of curve-fit makes the most sense?  
+5.    Plot the calibration curve (p(V)) where P is the pressure measured using the manometer and V is the voltage from the sensor at that height.   
+      Compare this curve with the manufacturer's calibration curve. 
 
-7.    Save your data
+6.    Save your data
+
 
  
 ## Ain’t No Mountain High Enough...:
