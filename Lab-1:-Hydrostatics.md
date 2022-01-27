@@ -77,11 +77,13 @@ By pressurizing the system, you are changing the manometer height, and you shoul
 
 1.    The calibration curve should give you a pressure if you give it a voltage (p(V)).    
 
-2.    Measure the height of water in each cylinder using the ruler. Record your measurements somewhere (spreadsheet, lab notebook, etc)
+2.    Fill the cylinder with water. Observe the heights in the graduated cylinders before pressuring the cylinder. Measure the height of water in each 
+      cylinder using the ruler. Record your measurements somewhere (spreadsheet, lab notebook, etc)
 
 3.    Using MATLAB, and the `analogRead()` command, capture **at least** 20 data points at each height and record the corresponding heights.
 
-4.    Repeat for 10 different heights.
+4.    Pressure the cylinder using the hand pump (be sure the tube clamp is open when pumping and be sure to lock it when you're finished pressurizing the 
+      cylinder. Repeat for 10 different heights.
 
 5.    Plot pressure versus the difference in heights between the water columns. Use MATLAB if you can. Show your TA this plot.
 
