@@ -1,7 +1,7 @@
 # Introduction
 MAE 224 is the Integrated Engineering Science Laboratory. This Wiki and associated github cover the Fluids portion of the 224 Lab. All lab manuals and documentation can be found here.
 
-_If you are just starting the lab course, begin with Lab Equipment Basics (below and [here](https://github.com/AndreasG11/MAE224/wiki/Lab-1,-Part-1:-Lab-Equipment-Basics))._
+_If you are just starting the lab course, begin with Lab Equipment Basics (below and [here](https://github.com/AndreasG11/MAE224/wiki/Lab-Equipment-Basics))._
 
 ## Prerequisites
 
