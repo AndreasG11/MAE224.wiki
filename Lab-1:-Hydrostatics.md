@@ -71,7 +71,7 @@ To connect the pressure sensor to the Particle Photon:
 
 ## Test your setup with the fluid
 
-### _We will be using the Photon/MATLAB to record pressure. To start, download Photon.m, IP_Photon.m, and Manometer.m and put them in the same working directory. Edit Manometer.m to reflect: (1) your Photon name, (2) Access Token, and (3) the analog pin connected to the sensor output._
+### _We will be using the Photon/MATLAB to record pressure. To start, download Photon.m, IP_Photon.m, and Manometer.m and put them in the same working directory. Edit Manometer.m to reflect: (1) the analog pin connected to the sensor output, (2) Serial Port (i.e. 'COM3')._
 
 By pressurizing the system, you are changing the manometer height, and you should be able to relate some measured height of the fluid column to the pressure it is applying to the transducer. By taking the appropriate data, you will be able to construct a calibration curve relating the pressure applied to the sensor to the voltage output. The calibration curve should give you a pressure if you give it a voltage (p(V)).  
 
