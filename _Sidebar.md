@@ -6,6 +6,7 @@
 - [Example 1 - Read and Write](https://github.com/AndreasG11/MAE224/wiki/Example-1-:-Read-and-Write-Pins)  
 - [Example 2 - PWMs](https://github.com/AndreasG11/MAE224/wiki/Example-2-:-PWMs) 
 - [Example 3 - Servos](https://github.com/AndreasG11/MAE224/wiki/Example-3-:-Servos)  
+- [Photon Names and Access Tokens](https://github.com/AndreasG11/MAE224/wiki/Particle-Photon-Names-and-Access-Tokens)
 
 ### [Technical Report Guidelines](https://github.com/AndreasG11/MAE224/wiki/Technical-Report-Guidelines)    
 
