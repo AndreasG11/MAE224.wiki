@@ -29,3 +29,5 @@
 * [Photon.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon.m)
 * [IP_Photon.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/IP_Photon.m)
 * [Manometer.m](https://github.com/AndreasG11/MAE224/blob/master/Manometer.m)
+* [Lab3_measurements_template.m](https://github.com/AndreasG11/MAE224/blob/master/Lab3_measurements_template.m)
+* [Lab3_servo_template.m](https://github.com/AndreasG11/MAE224/blob/master/Lab3_servo_template.m)
