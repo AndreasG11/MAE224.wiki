@@ -140,7 +140,7 @@ Your report is expected to include:
 - Commercial airplanes fly at Reynolds numbers on the order of several million. Think about how you can construct an experiment to get such high Reynolds numbers without building a facility the size of a commercial airplane.  
 
 ### Experimental procedure (10%)
-- Give enough details of the procedure and the scientific concept behind them.  
+- Give details of the procedure and the scientific concept behind them.  
 
 ### Results (15%) 
 - Flow rate vs. voltage calibration curves.
