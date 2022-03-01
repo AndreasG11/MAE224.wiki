@@ -135,24 +135,18 @@ For the airfoil, you should take data sets for, at minimum, three different wind
 
 ## Matlab Code to help with Pressure Integration
 
-We have added 2 matlab functions to the github source (available [here](https://github.com/d008/MAE224) ) called `airfoil_normals.m` and `cylinder_normals.m` these functions have the following format:
+We have added a matlab function to the github source (available [here](https://github.com/d008/MAE224) ) called `airfoil_normals.m` the function has the following format:
 
 ```matlab
 [ xn, yn, u, v ] = airfoil_normals( aoa );
 
-[ xn, yn, u, v ] = cylinder_normals();
 ```
 
-`aoa` is the input angle of attack for the airfoil (the cylinder code has no user inputs). Both functions return 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along both bodies to resolve lift and drag. Below is an example of the plots produced by both functions.
+`aoa` is the input angle of attack for the airfoil. The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. The function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil body to resolve lift and drag. Below is an example of the plots produced by both functions.
 
 <p align="center">
 <img src="https://github.com/d008/MAE224/blob/master/images/Lab4%20Matlab%20Example.png" width="500">  
 </p>
-
-
-### Questions:
-1.  Does the pressure along the upper and lower surfaces of the cylinder match?  Should it?  
-2.  Compare the results between the cases which utilize the tripwire.  Do the results look different?  What is physical phenomena that underlies this?  
 
 ## Lab Write-Up  
 
