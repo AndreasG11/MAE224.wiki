@@ -86,7 +86,7 @@ The first component of the lab is to simulate the airfoil you’ll be using in Q
 ### Questions
   
 
-1. Change the Reynolds number of your simulations and compare with your results from above. What happens to the lift and drag curves?     
+1. Change the Reynolds number of your simulations and compare with your experimental results. What happens to the lift and drag curves?     
 
 2. The “Stall Point” is known as the location where the lift curve drops off.  How does Re affect this point?  
 
