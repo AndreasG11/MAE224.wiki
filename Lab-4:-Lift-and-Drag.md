@@ -133,30 +133,6 @@ For the airfoil, you should take data sets for, at minimum, three different wind
 6.  Stunt planes are capable of flying upside down. How is this possible?
 7.  How do your experimental results compare with the simulations? Comment on any differences and explain them.
 
-## Experiment: Cylinder  
-
-<p align="center">
-<img src="https://github.com/mkfu/MAE224/blob/master/images/cylinderexp.png" width="600">  
-</p>
-
-<p align="center">
-Figure 6: Cylinder in the wind tunnel. 
-</p>
-
-The third task of this lab is to measure the pressure distribution around a cylinder at two wind speeds. In another wind tunnel, there is a medium-sized cylinder, with a diameter of D = 10 cm, which has holes evenly distributed along both sides. The holes are connected to pressure sensors. Similar to the airfoil tests, you can determine drag coefficient for the cylinder using the pressure distribution around the cylinder. You should take measurements at two different speeds.  Additionally, you should take sets of measurements with and without the tripwire set up in the tunnel (between taps 3 and 4 at the top of the cylinder). Cylinder span is 15cm via Mike. The Matlab code to access the cylinder pressure data is similar to the airfoil:
-
-```matlab
-%Name of the photon inside the cylinder
-name = 'MRCYLINDER'; 
-%Access token
-atoken = '58423eff3e51a295b275a62e5d257cd190d16d17'; 
-
-g = Photon(name,atoken);
-
-[pt, pb] = g.mrcylinder;
-```
-Here `pt` and `pb` are column vectors of the pressure taps, note that the stagnation pressure tap is #1, and the tap index increases along the top surface (to #11 at the rear). The vector `pb` begins with tap #12, located on the aft cylinder side and the index increases back towards the front (wrapping around the cylinder). Element #10 of `pb` is the tap nearest the stagnation point tap on the bottom of the cylinder. 
-
 ## Matlab Code to help with Pressure Integration
 
 We have added 2 matlab functions to the github source (available [here](https://github.com/d008/MAE224) ) called `airfoil_normals.m` and `cylinder_normals.m` these functions have the following format:
