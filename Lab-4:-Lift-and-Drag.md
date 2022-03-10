@@ -115,7 +115,19 @@ atoken = 'e9cf36b5a026caed895292f11d0d2cb7e201fd12';
 
 g = Photon(name,atoken);
 
-[pt,pb,aoa] = g.mrsairfoil;
+number_of_AoAs = 20 % take a minimum of 20 AoA, ranging roughly from -5 -> 40
+% be sure to get a measurement at an AoA of 0 degrees, and a measurements
+% around the stall point
+for i=1:number_of_AoAs % number of AoA's you are taking measurements at
+i
+[pt(:,i),pb(:,i),aoa(i)] = g.mrsairfoil;
+
+
+close all
+[ xn, yn, u, v ] = airfoil_normals( aoa(i),1);
+fprintf('Press Enter After changing AoA and updating the Lift/Drag filename on the desktop')
+pause
+end
 
 ```
 The output of the matlab function `mrsairfoil` will give you three variables, in the above example we have called these `pt`, `pb` and `aoa` but you may name them whatever you like. The variables `pt` and `pb` are column vectors containing the pressure at a certain location on the airfoil. `pt` corresponds to the taps on top of the airfoil, with index 1 being the top tap closest to the leading edge. `pb` contains measurements of the pressure taps on the bottom of the airfoil, however, be aware that the tap numbering wraps around the trailing edge of the airfoil (i.e. tap 17 is the tap closest to the trailing edge on the bottom side, and is index #1 of `pb`). Pressure output is in Pascals (Pa). The other variable, `aoa`, is the angle of attack measured by an accelerometer located inside the airfoil, the corresponding units are degrees. It has a resolution of +/- 1 degree for this setup.
