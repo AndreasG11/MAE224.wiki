@@ -135,10 +135,11 @@ For the airfoil, you should take data sets for, at minimum, three different wind
 
 ## Matlab Code to help with Pressure Integration
 
-We have added a matlab function to the github source (available [here](https://github.com/d008/MAE224) ) called `airfoil_normals.m` the function has the following format:
+We have added a matlab function to the github source (available [here](https://github.com/AndreasG11/MAE224/blob/master/airfoil_normals.m) ) called `airfoil_normals.m` the function has the following format:
 
 ```matlab
-[ xn, yn, u, v ] = airfoil_normals( aoa );
+plotflag = 1; %plots the airfoil normals
+[ xn, yn, u, v ] = airfoil_normals( aoa, plotflag );
 
 ```
 
