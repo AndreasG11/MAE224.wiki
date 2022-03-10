@@ -32,3 +32,4 @@
 * [Lab3_measurements_template.m](https://github.com/AndreasG11/MAE224/blob/master/Lab3_measurements_template.m)
 * [Lab3_servo_template.m](https://github.com/AndreasG11/MAE224/blob/master/Lab3_servo_template.m)
 * [Lab3_plot_velocity_profile.m](https://github.com/AndreasG11/MAE224/blob/master/plot_velocity_profile.m)
+* [airfoil_normals.m](https://github.com/AndreasG11/MAE224/blob/master/airfoil_normals.m)
