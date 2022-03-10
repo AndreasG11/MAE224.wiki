@@ -163,5 +163,5 @@ plotflag = 1; %plots the airfoil normals
 
 ## Lab Worksheet  
 
-You will be submitting a worksheet for your lab. Remember to answer each question clearly and include plots and data where necessary to support your answers.
+You will be submitting a [worksheet](https://github.com/AndreasG11/MAE224/blob/master/MAE224_Lab4Worksheet.docx) for your lab. Remember to answer each question clearly and include plots and data where necessary to support your answers.
 
