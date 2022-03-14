@@ -107,7 +107,7 @@ What explains the variability you see in the velocity measurements you take at a
 
 ## Lab Write-Up  
 
-**Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This report must be a maximum of 2 pages.**
+**Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. Please refer to the [Technical Report Guidelines](https://github.com/AndreasG11/MAE224/wiki/Technical-Report-Guidelines) section. This report must be a maximum of 2 pages.**
 
 Your report is expected to include:  
 ### Abstract (10%)  
