@@ -115,7 +115,7 @@ atoken = 'e9cf36b5a026caed895292f11d0d2cb7e201fd12';
 
 g = Photon(name,atoken);
 
-number_of_AoAs = 20 % take a minimum of 20 AoA, ranging roughly from -5 -> 40
+number_of_AoAs = 10 % take a minimum of 10 AoA, ranging roughly from -5 -> 40
 % be sure to get a measurement at an AoA of 0 degrees, and a measurements
 % around the stall point
 for i=1:number_of_AoAs % number of AoA's you are taking measurements at
