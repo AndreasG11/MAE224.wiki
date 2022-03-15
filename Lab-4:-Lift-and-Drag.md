@@ -161,7 +161,11 @@ plotflag = 1; %plots the airfoil normals
 <img src="https://github.com/d008/MAE224/blob/master/images/Lab4%20Matlab%20Example.png" width="500">  
 </p>
 
+## Some Clarifications and Answers to Common Questions
+
+Please look [here](https://github.com/AndreasG11/MAE224/blob/master/Lab%204%20Clarifications.pdf) for some clarifications to the Lab worksheet and some common questions with QBlade.
+
 ## Lab Worksheet  
 
-You will be submitting a [worksheet](https://github.com/AndreasG11/MAE224/blob/master/MAE224_Lab4Worksheet.docx) for your lab. Remember to answer each question clearly and include plots and data where necessary to support your answers.
+You will be submitting a [worksheet](https://github.com/AndreasG11/MAE224/blob/master/MAE224_Lab4Worksheet.docx) for your lab. Remember to answer each question clearly and include plots and data where necessary to support your answers. And be sure to start early! The data analysis for this lab is a bit more involved than the previous labs.
 
