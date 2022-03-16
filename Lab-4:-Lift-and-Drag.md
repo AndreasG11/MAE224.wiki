@@ -126,6 +126,9 @@ i
 close all
 [ xn, yn, u, v ] = airfoil_normals( aoa(i),1);
 fprintf('Press Enter After changing AoA and updating the Lift/Drag filename on the desktop')
+save('airfoil_data_speed1.mat','pt','pb','aoa') % Saves the data after each iteration, when you are done taking data this will be a file with 3 variables 
+% pt, pb, aoa, where pt is a [num_press_taps X num_aoas_taken] matrix of the pressure tap data for the taps on the top of the airfoil at each angle of attack
+% aoa is just a single array of the angles of attack you took
 pause
 end
 
