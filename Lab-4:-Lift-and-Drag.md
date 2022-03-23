@@ -83,7 +83,7 @@ This lab will occur in two different parts, and groups will rotate between the d
 ## Airfoil Simulations: 
 The first component of the lab is to simulate the airfoil you’ll be using in Qblade.  You will find an introduction to modeling airfoils with Qblade here: [Introduction to Airfoils and Qblade](https://github.com/AndreasG11/MAE224/wiki/Introduction-to-Airfoils-and-Qblade). Note that Qblade returns the section lift coefficient, ![](https://github.com/d008/MAE224/blob/master/equations/section_lift.png). You should follow the tutorial to determine the lift and drag coefficients for the configuration used in the lab, specifically the NACA 0018 airfoil.  Make sure that you include some representative plots of the pressure coefficient ![](https://github.com/d008/MAE224/blob/master/equations/Cp.png) (we do not need to see every pressure coefficient plot, choose some illustrative values and compare with experiments) as well as ![](https://github.com/d008/MAE224/blob/master/equations/Cl.png) and ![](https://github.com/d008/MAE224/blob/master/equations/Cd.png) vs. ![](https://github.com/d008/MAE224/blob/master/equations/alpha.png) in your lab report.  Note that you can combine plots of simulation results with the experimental data to save space and more importantly make comparisons easier for the reader.
 
-### Questions
+### Questions (THESE ARE THE SAME AS THE WORKSHEET)
   
 
 1. Change the Reynolds number of your simulations and compare with your experimental results. What happens to the lift and drag curves?     
@@ -139,7 +139,7 @@ To find the lift and drag coefficients, you will require the forces on the body.
 
 For the airfoil, you should take data sets for, at minimum, three different wind speeds and a large number of angles of attack, sufficient to trace out a relatively good plot of lift coefficient vs. angle of attack.  To determine the speed of the tunnel, you will need to use the digital pitot probe read-out on the wind tunnel and calculate the freestream velocity. Note: do **not** go above 20 m/s in the wind tunnel. This could result in damage to the equipment).  For all runs, you should have successfully collected pressure data, angle of attack as measured by the Photon, and the forces measured by the force balance in the wind tunnel.  You should, in your report, make a comparison between ![](https://github.com/d008/MAE224/blob/master/equations/Cp.png), ![](https://github.com/d008/MAE224/blob/master/equations/Cl.png) and ![](https://github.com/d008/MAE224/blob/master/equations/Cd.png), the curves for the simulation, the direct force measurements, and the determinations made from the pressure taps. Make sure to measure the chord and the span of the airfoil! (Airfoil span is 47cm and chord length is 30.5cm via Mike).
 
-### Questions:
+### Questions: (THESE ARE THE SAME AS WHAT IS ON THE WORKSHEET)
 1.  For both the experiment and simulation, what happens to the lift at zero angle of attack? Why?
 2.  The lift appears to decrease at a certain angle of attack, why do you think this is the case?
 3.  The drag increases sharply also, why is this? Are these two phenomena related?
