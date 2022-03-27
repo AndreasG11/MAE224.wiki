@@ -38,7 +38,7 @@ Final Report **due by 5pm on Dean's Date (May 14th, 2017)**, both group and indi
 You and your lab partners will collaborate on the 8 page group report and hand in one single .pdf document (via email to the lab email address). Maximum length is 8 pages for the group section. It should include the following:
 
 ### Introduction
-- Discuss the scientific concept of the final project.
+- Discuss scientific concepts of the final project.
 - Effectivelly present the objectives and purpose of the final project.
 
 ### Experimental Setup
