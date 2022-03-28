@@ -66,7 +66,7 @@ For the final plane, we essentially want something which is normal to both our o
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo9.png" width="800">  
 </p>  
 
-Now save your part and download the two files on github called “metric_hub.prt” and “Rotor_Assembly.asm” and put these files in your working directory. MAKE SURE THESE FILES ARE IN YOUR CURRENT WORKING DIRECTORY! Open the “Rotor_Assembly.asm” file and you should see a donut-shaped hub, this is the beginning of your wind turbine! All we have to do is bring in your rotor and quickly pattern it.   
+**Now save your part** (in the save dialog, "save to" refers to the DIRECTORY you are saving into) and download the two files on github called “metric_hub.prt” and “Rotor_Assembly.asm” and put these files in your working directory. MAKE SURE THESE FILES ARE IN YOUR CURRENT WORKING DIRECTORY! Open the “Rotor_Assembly.asm” file and you should see a donut-shaped hub, this is the beginning of your wind turbine! All we have to do is bring in your rotor and quickly pattern it.   
 
 Once you have the assembly open, click the “Assemble” button at the top to add more parts to your assembly. 
 
