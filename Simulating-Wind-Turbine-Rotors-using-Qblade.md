@@ -120,3 +120,6 @@ Lastly, even though BEM is a powerful tool, it is not without inaccuracies. Most
 The next tutorial goes through the export procedure for Creo, you can continue on with our simple 3 bladed rotor, or you may use your own design. The steps are exactly the same, but remember, do NOT change the root geometry (innermost 2 sections), copy it to new rotor designs EXACTLY as it appears in the Qblade_Starternew file!
 
 **Upon completion, please show your TA your final output graphs.**
+
+If you decide to add another airfoil shape other than the NACA2412 already included in the qblade file, you will have to run a polar analysis of it with the same angle of attack range (-10 to 20), DO NOT try to simulate a larger angle of attack range, that is what the extrapolation is for (QBLADE cannot simulate accurately the flow at high angles of attack, that is why the extrapolation step exists).
+
