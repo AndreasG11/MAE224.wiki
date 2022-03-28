@@ -84,7 +84,11 @@ The hub part has already been secured to the default assembly coordinate system 
 
 For example, we will first select the axial plane (second one we created) and align it with the hub axial plane. Notice how New_Blade_1:DTM2 and ASM_Right_F1 have been selected in the “Placement” menu and the constraint type is set to Coincident. Now click New Constraint at the bottom of the current constraint to add an additional constraint.  
 
+Clarification: Don't worry if your blade looks like it is in a weird position as you add the first 2 constraints, they are just to orient the blade rotation-wise, the 3rd constraint will position the blade onto the hub and it will look like a turbine finally
+
 TIP: Drag the blue center of the part around if you need to reposition it, sometimes Creo likes to move the part around when setting constraints.
+
+TIP: You can hover over a plane to see its name appear, you can use this to check which plane is which! (i.e which planes are associated with the hub (they'll have asm in the name) and which are attached to the blade)
 
 
 <p align="center">
