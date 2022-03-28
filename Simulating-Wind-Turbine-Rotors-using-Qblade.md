@@ -87,6 +87,9 @@ Section 3: 0.006, 0.02, 75
 Section 4: 0.075, 0.02, 25   
 
 Then click save and your rotor should look like the following (tip: click show rotor in the top left):   
+<p align="center">
+<img src="https://github.com/AndreasG11/MAE224/blob/master/lab5_show_rotor_location.png" width="1000">  
+</p>  
 
 Now click the next tab to the right of the rotor design and enter the BEM simulation module. This module will solve the BEM equations for us and output the results in exportable graphs. Click “Define Simulation” on the right to begin.
 
