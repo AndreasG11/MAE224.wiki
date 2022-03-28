@@ -1,7 +1,7 @@
 # Importing Wind Turbine Rotors to Creo 3.0  
 This tutorial resumes our quest to design and 3-D print a small wind turbine rotor, for this tutorial you will need to have covered the first 2 Qblade tutorials and you will also need access to Creo 3.0 (available in the student lounge and the MAE machine shop).  
 
-The first step is to return to our rotor geometry setup tab in Qblade and edit the rotor we want to export. In this case it is the 3-bladed 2412 rotor. Above the rotor section tab, click the “Advanced Blade Design” button. You are going to change the values in the column labeled “Twist Pt (%c)” to all zeros. This does not affect our BEM results, but all of the airfoils will be aligned at the leading edges. This makes 3-D printing waaaaaay easier since we will have a flat front surface to reference. Your window should look like the following:
+The first step is to return to our rotor geometry setup tab in Qblade and edit the rotor we want to export. In this case it is the 3-bladed 2412 rotor. Above the rotor section tab, click the “Advanced Blade Design” button (so click **Edit** and then click the tab labelled **Advanced Blade Design**). You are going to change the values in the column labeled “Twist Pt (%c)” to all zeros. This does not affect our BEM results, but all of the airfoils will be aligned at the leading edges. This makes 3-D printing waaaaaay easier since we will have a flat front surface to reference. Your window should look like the following:
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo1new.png" width="800">  
@@ -41,7 +41,7 @@ Now we have a blade which looks kind of like a bunch of triangles if you click o
 
 TIP: Re-orient your part by clicking the scroll wheel to rotate, or pressing shift and clicking the wheel to pan.  
 
-Change your view so that the diamond hub section is visible and select the “Plane” button in the “Model” tab at the top. This tool allows us to set up planes on our part, this is useful since 3 of these guys together make up a coordinate system.
+Change your view so that the diamond hub section is visible and select the “Plane” button in the “Model” tab at the top. This tool allows us to set up planes on our part, this is useful since 3 planes together make up a coordinate system.
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo6.png" width="800">  
