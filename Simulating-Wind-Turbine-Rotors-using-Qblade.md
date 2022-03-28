@@ -1,4 +1,6 @@
 # Designing Wind Turbine Rotors using Qblade
+
+** [here are some notes to help clarify this tutorial](https://github.com/AndreasG11/MAE224/blob/master/Lab%205%20QBLADE%20Sim%20Notes.pdf)**
 <p align="center">
 <img src="https://github.com/d008/MAE224/blob/master/images/tumblr_inline_ncvqpnnT1k1sfsefv.gif" width="650">
 </p>
