@@ -138,7 +138,7 @@ Now you will need a reference axis, select the one at the center of the hub. Cha
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo18.png" width="800">  
 </p>  
-** now click the green check mark **
+**now click the green check mark**
 
 Your final design should look like the following, now would be a good time to save the assembly. The final step is to export this file to use in the 3-D printer program, Cura. 
 
