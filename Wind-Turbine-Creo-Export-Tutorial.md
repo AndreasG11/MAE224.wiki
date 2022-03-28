@@ -17,7 +17,7 @@ Hit export and we are done with the Qblade part of the tutorial. Now you will ne
 </p>  
 
 # Importing STL Blades into Creo 3.0  
-Once you have Creo open, select your working directory by clicking the tab of that name in the upper left. Next, click “Open” and change the drop-down menu for Type to All Files (*) in the dialog box. Maneuver to the location of the .stl blade we just created and select it for import.  
+Once you have Creo open, select your working directory by clicking the tab labelled "Select Working Directory" in the upper left. Next, click “Open” and change the drop-down menu for Type to All Files (*) in the dialog box. Maneuver to the location of the .stl blade we just created and select it for import.  
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo3.png" width="800">  
