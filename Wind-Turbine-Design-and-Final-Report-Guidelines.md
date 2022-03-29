@@ -42,7 +42,7 @@ You and your lab partners will collaborate on the 8 page group report and hand i
 - Effectivelly present the objectives and purpose of the final project.
 
 ### Experimental Setup
-- Give some detail on the measurements you made.
+- Give detail on the measurements you made.
 
 ### Design Process
 - Images and specifications (don't go overboard with the dimensions you give us).
