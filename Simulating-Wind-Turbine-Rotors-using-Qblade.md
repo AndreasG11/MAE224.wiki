@@ -123,5 +123,5 @@ The next tutorial goes through the export procedure for Creo, you can continue o
 
 If you decide to add another airfoil shape other than the NACA2412 already included in the qblade file, you will have to run a polar analysis of it with the same angle of attack range (-10 to 20), DO NOT try to simulate a larger angle of attack range, that is what the extrapolation is for (QBLADE cannot simulate accurately the flow at high angles of attack, that is why the extrapolation step exists).
 
-**For your initial design, DO NOT HAVE MORE THAN 3 BLADES. Use this week as a test for the different kinds of airfoil designs/thicknesses, not the number of blades**
+**For your initial design, DO NOT HAVE MORE THAN 5 or 6 BLADES. Use this week as a test for the different kinds of airfoil designs/thicknesses, not the number of blades**
 
