@@ -15,6 +15,7 @@ Like last semester, the “best” designs will get a treat: treat and definitio
 -	Must choose one of the 4 Cura print defaults  
 -	The rotation vector must be aligned with the tunnel velocity. (i.e. turning clockwise when looking down the tunnel)  
 -	*Note:* The RPM output that you will measure is the RPM of the motor. 1 RPM of the motor is equal to 3/4 RPM of the turbine. Do not forget to convert from the RPM of the motor to the RPM of the turbine when performing your calculations!
+
 **Each lab day before leaving lab, give your design to the AI and wait for them to convert it to 3D printing GCODE to check the print time. If it takes too long to print, you will need to change your design!**
 # Tools:
 -	Each turbine must attach to the shaft in the wind tunnel   
