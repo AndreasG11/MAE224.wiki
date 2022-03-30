@@ -82,7 +82,7 @@ Find the rotor blade part which we just created (everything is in your working d
 
 The hub part has already been secured to the default assembly coordinate system by the AIs, now we will be telling the program where we want to put the rotor by using the datum planes you created earlier. The colored arrows and arcs allow you to dynamically shift the rotor blade around the workspace. Notice also that the ribbon options at the top have changed to reflect the component placement options. Basically we will need to provide a number of constraints on the location of the part so that Creo knows where to place it relative to the other parts. **Clicking on the Placement tab** at the top left lets you see a list of the constraints with the type and the geometry being constrained.  
 
-For example, we will first select the axial plane (second one we created) and align it with the hub axial plane. Notice how New_Blade_1:DTM2 and ASM_Right_F1 have been selected in the “Placement” menu and the constraint type is set to Coincident. Now click New Constraint at the bottom of the current constraint to add an additional constraint.  
+We will first select the axial plane (second one we created) and align it with the hub axial plane. Notice how New_Blade_1:DTM2 and ASM_Right_F1 have been selected in the “Placement” menu and the constraint type is set to Coincident. Now click New Constraint at the bottom of the current constraint to add an additional constraint.  
 
 Clarification: Don't worry if your blade looks like it is in a weird position as you add the first 2 constraints, they are just to orient the blade rotation-wise, the 3rd constraint will position the blade onto the hub and it will look like a turbine finally
 
