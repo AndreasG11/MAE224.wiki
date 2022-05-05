@@ -132,7 +132,7 @@ o	Why were we able to apply Bernoulli’s equation to the Pitot tube?
 - **Explain** if your results were what you expected- don't just state what trends you saw. Why did these observed trends occur?  
 - Answer all previous questions.
 - What other techniques could someone have employed to measure the velocity in a similar flow? 
-- Follow the [Error Analysis Guidelines from Lab 2](https://github.com/d008/MAE224/wiki/Lab-2:-Pipe-Flow#error-analysis-guidelines) to perform a similar error analysis in which you propagate uncertainty in your measurements--the reported accuracy of the pressure transducer--to uncertainties in your velocities. Comment on the differences between this source of uncertainty and the variability in velocities you measure at a single location/flow rate.
+- Follow the [Error Analysis Guidelines from Lab 2](https://github.com/AndreasG11/MAE224/wiki/Lab-2:-Pipe-Flow#error-analysis-guidelines) to perform a similar error analysis in which you propagate uncertainty in your measurements--the reported accuracy of the pressure transducer--to uncertainties in your velocities. Comment on the differences between this source of uncertainty and the variability in velocities you measure at a single location/flow rate.
 
 ### Conclusions (15%)  
 - Summarize your **findings** (don’t just state what you did!).  
